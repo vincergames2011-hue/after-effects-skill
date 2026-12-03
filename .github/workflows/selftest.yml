@@ -1,0 +1,19 @@
+name: Self-test
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  simulator:
+    name: Simulator checks (Windows)
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Self-test, examples and doc examples in the AE simulator
+        shell: pwsh
+        run: ./tests/run-all.ps1

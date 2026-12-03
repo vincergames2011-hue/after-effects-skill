@@ -1,0 +1,9 @@
+node_modules/
+*.aep
+*.aepx
+*.mp4
+*.mov
+*.gif
+*.log
+.DS_Store
+Thumbs.db
